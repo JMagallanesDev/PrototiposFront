@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #f5f0e6;
+  color: #1b2a4a;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+html.dark body {
+  background-color: #10182c;
+  color: #f5f0e6;
+}
+
+/* Minimum comfortable tap target on touch devices */
+@media (pointer: coarse) {
+  button,
+  a {
+    min-height: 44px;
+  }
+}
